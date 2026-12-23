@@ -84271,5 +84271,12 @@
     "author": "Finn-Christopher Krause",
     "description": "TidyLinks gives you a calm, visual board to organize and manage your bookmarks directly in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "finnxwz/tidylinks"
+  },
+  {
+    "id": "somafm-radio",
+    "name": "SomaFM Radio",
+    "author": "jarry5",
+    "description": "Listen to SomaFM radio stations with favorites, live track history, auto-reconnect, sleep timer, and status bar controls.",
+    "repo": "jarry5/somafm-obsidian-radio"
   }
 ]
